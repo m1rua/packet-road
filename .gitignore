@@ -17,6 +17,5 @@ crash.*.log
 # Local credentials and Python environments.
 .env
 .env.*
-!.env.example
 .venv/
 venv/
